@@ -63,7 +63,7 @@ on:
       - "Validate Skills"
       - "Validate Submission Gate"
       - "Call Webhooks on Main Push"
-      - "Canvas Smoke Test \\u2014 Comment"
+      - "Canvas Smoke Test — Comment"
     types: [completed]
 
 permissions:
